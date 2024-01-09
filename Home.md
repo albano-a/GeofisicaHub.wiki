@@ -4,14 +4,21 @@ This roadmap will not contain dates and the order might be arbitrary. I do not a
 
 Pages that need to be added
 [x] - "Draw" page
+
 [] - "Articles" page
+
 [] - "Resources" page
+
 [] - "Calculators" page
+
 [] - "Other tools" page
 
 Features that will be added
+
 [] - Petrophysics calculations
+
 [] - Digital Signal Processing calculations
+
 [] - Linear Algebra calculations
 
 And more...
