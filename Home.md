@@ -14,6 +14,8 @@ Pages that need to be added
 
 [] - "Other tools" page
 
+[] - Dark Mode
+
 Features that will be added
 
 [] - Petrophysics calculations
