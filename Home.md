@@ -4,21 +4,19 @@ This roadmap will not contain dates and the order might be arbitrary. I do not a
 
 Pages that need to be added
 
-[x] - "Draw" page
-
-[] - "Articles" page
+[X] - "Articles" page
 
 [] - "Resources" page
 
-[] - "Calculators" page
+[X] - "Calculators" page
 
 [] - "Other tools" page
 
-[] - Dark Mode
+[] - Dark Mode - It's really hard to integrate a dark mode. Everything bugs out.
 
 Features that will be added
 
-[] - Petrophysics calculations
+[] - Petrophysics calculations - Started adding.
 
 [] - Digital Signal Processing calculations
 
